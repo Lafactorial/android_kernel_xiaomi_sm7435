@@ -91,14 +91,14 @@ jobs:
           path: workspace/devicetrees
           fetch-depth: 1
 
-      - name: Download AOSP Clang (clang-r584948b)
+      - name: Download AOSP Clang (clang-r547379)
         run: |
           set -euxo pipefail
 
           mkdir -p workspace
           cd workspace
 
-          echo "=== Downloading Clang r584948b ==="
+          echo "=== Downloading Clang r547379 ==="
           git clone --depth=1 --filter=blob:none --sparse \
             -b mirror-goog-main-llvm-toolchain-source \
             https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86 \
@@ -106,7 +106,7 @@ jobs:
 
           cd clang-tmp
 
-          CLANG_DIR="clang-r584948b"
+          CLANG_DIR="clang-r547379"
           echo "Selected version: $CLANG_DIR"
 
           # Klasörün gerçekten var olduğunu kontrol et
