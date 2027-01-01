@@ -98,7 +98,7 @@ jobs:
           mkdir -p workspace
           cd workspace
 
-          echo "=== Downloading Clang r547379 ==="
+          echo "=== Downloading Clang r639965 ==="
           git clone --depth=1 --filter=blob:none --sparse \
             -b mirror-goog-main-llvm-toolchain-source \
             https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86 \
@@ -106,7 +106,7 @@ jobs:
 
           cd clang-tmp
 
-          CLANG_DIR="clang-r547379"
+          CLANG_DIR="clang-r639965"
           echo "Selected version: $CLANG_DIR"
 
           # Klasörün gerçekten var olduğunu kontrol et
