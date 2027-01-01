@@ -91,7 +91,7 @@ jobs:
           path: workspace/devicetrees
           fetch-depth: 1
 
-      - name: Download AOSP Clang (clang-r547379)
+      - name: Download AOSP Clang (clang-r639965)
         run: |
           set -euxo pipefail
 
